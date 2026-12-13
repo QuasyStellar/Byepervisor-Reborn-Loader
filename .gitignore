@@ -1,0 +1,14 @@
+*.o
+bin/
+*.elf
+*.bin
+!release/byepervisor-reborn-loader-1040.elf
+shellcode/break_hv/break_hv.h
+shellcode/0607/shellcode_0607.h
+shellcode/hv/shellcode_hv.h
+shellcode/kernel/shellcode_kernel.h
+shellcode/kernel_13xx/shellcode_kernel_13xx.h
+shellcode/kernel_1160/shellcode_kernel_1160.h
+shellcode/kernel_89/shellcode_kernel_89.h
+.DS_Store
+*.dSYM/
